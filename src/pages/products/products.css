@@ -1,0 +1,226 @@
+
+/* Título de la página de productos más pequeño */
+.products-title {
+  font-size: var(--text-3xl);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 1rem 0;
+}
+
+/* Wrapper del grid centrado */
+.products-grid-wrapper {
+  padding: 1.25rem 3rem 0 3rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1rem;
+  padding: 0 0 3rem 0;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid #ffffff;
+  padding: 1.5rem 1rem 1rem 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card h3 {
+  margin: 1rem 0 0.5rem 0;
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+}
+
+.product-price {
+  font-size: var(--text-lg);
+  color: var(--text);
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+/* Card estructura personalizada */
+.custom-card {
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+}
+.card-img-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+  border: 2px solid #e2d6c2;
+  background: #fff;
+}
+.product-image {
+  width: 100%;
+  height: 350px;
+  object-fit: scale-down;
+  border-radius: 0.7rem;
+}
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.card-title {
+  margin-bottom: 0.5rem;
+}
+.card-desc {
+  color: var(--text);
+  font-size: var(--text-base);
+  margin-bottom: 1.2rem;
+}
+.card-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+}
+.add-btn {
+  background: #fff;
+  border: 1px solid #e2d6c2;
+  border-radius: 0.5rem;
+  padding: 0.3rem 1rem;
+  color: var(--text);
+  font-weight: 500;
+  font-size: var(--text-base);
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+.add-btn:hover {
+  background: var(--text-2);
+  border-color: #d1bfa3;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  font-size: var(--text-xl);
+  color: var(--text-2);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .products-header {
+    padding: 1.5rem 1.5rem 0 1.5rem;
+  }
+
+  .products-title {
+    font-size: var(--text-2xl);
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .products-controls {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .controls-left,
+  .controls-right {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .controls-right {
+    order: -1; /* Búsqueda primero en mobile */
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .controls-right input {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .product-card {
+    min-height: auto;
+  }
+
+  .product-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 640px) {
+  .products-header {
+    padding: 1rem 1rem 0 1rem;
+  }
+
+  .products-title {
+    font-size: var(--text-xl);
+  }
+
+  .products-grid {
+    padding: 1rem;
+  }
+
+  .product-image {
+    height: 200px;
+  }
+}
+
+/* Header de productos con controles */
+.products-header {
+  padding: 2rem 3rem 0 3rem;
+}
+
+.products-title {
+  font-size: var(--text-3xl);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 1rem 0;
+}
+
+/* Controles de productos en pantalla grande */
+.products-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.controls-left {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.controls-right {
+  flex: 0 1 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
